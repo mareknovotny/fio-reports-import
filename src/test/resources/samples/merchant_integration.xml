@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MerchantStatement xmlns="http://www.fio.cz/IBSchema">
+  <Info>
+    <accountId>int-acc</accountId>
+    <bankId>int-bank</bankId>
+    <currency>EUR</currency>
+    <iban>EU00000000000000000000</iban>
+    <bic>INTBIC</bic>
+    <dateStart>2025-11-01</dateStart>
+    <dateEnd>2025-11-03</dateEnd>
+  </Info>
+  <TransactionList>
+    <Transaction>
+      <operationId>1</operationId>
+      <orderId>10</orderId>
+      <date>2025-11-02</date>
+      <amount>100.00</amount>
+      <note>with-offset</note>
+      <transactionDateTime>2025-11-02T12:34:56+02:00</transactionDateTime>
+    </Transaction>
+    <Transaction>
+      <operationId>2</operationId>
+      <orderId>20</orderId>
+      <date>2025-11-03</date>
+      <amount>50.25</amount>
+      <note>no-offset</note>
+      <transactionDateTime>2025-11-03T08:00:00</transactionDateTime>
+      <settlementDate>2025-11-04</settlementDate>
+    </Transaction>
+  </TransactionList>
+</MerchantStatement>
